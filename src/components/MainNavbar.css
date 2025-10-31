@@ -1,0 +1,49 @@
+/* MainNavbar.css */
+.main-navbar {
+  background: linear-gradient(90deg, #ffffff, #fff7f2);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: background 0.25s ease;
+  height: 64px;
+}
+
+/* اسم الماركة/اللوجو */
+.brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.06rem;
+}
+
+/* روابط الناف */
+.nav-item {
+  margin-left: 1rem;
+  margin-right: 0.5rem;
+  position: relative;
+}
+
+/* active link styling من NavLink - react-router يضيف active تلقائياً */
+.nav-item.active {
+  font-weight: 700;
+}
+
+/* إضافة خط صغير تحت العنصر النشط */
+.nav-item.active::after {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #d9480f;
+  border-radius: 2px;
+  margin-top: 6px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 575px) {
+  .main-navbar {
+    height: auto;
+    padding: 0.5rem 0;
+  }
+  .brand {
+    font-size: 1.05rem;
+  }
+}
+

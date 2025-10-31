@@ -1,0 +1,10 @@
+.home-page {
+  padding: 3rem 1rem;
+  min-height: calc(100vh - 4.5rem);
+  background: linear-gradient(180deg, #fff, #fffaf6);
+}
+
+.home-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
